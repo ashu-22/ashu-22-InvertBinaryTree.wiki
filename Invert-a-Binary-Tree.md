@@ -1,0 +1,2 @@
+Google Employees hired some people who are very well in a write down all the algorithm.They have some good understanding regarding How to solve the problems on their own. 
+But they did not know about How to invert a binary tree. So, Some companies just looking out for the solution for this problem.We have described How to invert a binary tree in Java.first, we have to define its node(class) in DataStructure.Then, we have to put it out their first and last node.With the help of first and last node, we can easily understand how to solve this problem easily.
